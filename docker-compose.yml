@@ -1,6 +1,6 @@
 services:
   localstack:
-    image: localstack/localstack:latest
+    image: localstack/localstack:3.8.1
     container_name: datacite_localstack
     ports:
       - "4566:4566"
@@ -9,7 +9,7 @@ services:
       - DEBUG=1
       - DOCKER_HOST=unix:///var/run/docker.sock
       - AWS_ENDPOINT=http://localhost:4566
-      - AWS_REGI0N=us-east-1
+      - AWS_REGION=us-east-1
       - AWS_ACCESS_KEY=test
       - AWS_SECRET_ACCESS_KEY=test
     volumes:
